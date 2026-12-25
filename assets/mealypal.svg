@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="156" viewBox="0 0 440 156">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="439" height="155" rx="6" fill="#111318" stroke="#21262D" stroke-width="1"/>
+  <circle cx="24" cy="26" r="3.2" fill="#10B981"/>
+  <text x="36" y="30.5" class="sans" font-size="15.5" font-weight="600" fill="#F0F6FC">MealyPAL</text>
+  <text x="416" y="29.5" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.9" fill="#10B981">LIVE ↗</text>
+
+  <text x="24" y="57" class="sans" font-size="12.5" fill="#8B949E">Turns messy mess menus, text or photo, into tracked</text>
+  <text x="24" y="75" class="sans" font-size="12.5" fill="#8B949E">meals with an AI nutrition coach.</text>
+
+  <rect x="24" y="92" width="50" height="22" rx="4" fill="#161B22" stroke="#21262D"/>
+  <text x="49" y="106.5" text-anchor="middle" class="mono" font-size="10.5" fill="#C9D1D9">React</text>
+  <rect x="82" y="92" width="64" height="22" rx="4" fill="#161B22" stroke="#21262D"/>
+  <text x="114" y="106.5" text-anchor="middle" class="mono" font-size="10.5" fill="#C9D1D9">FastAPI</text>
+  <rect x="154" y="92" width="76" height="22" rx="4" fill="#161B22" stroke="#21262D"/>
+  <text x="192" y="106.5" text-anchor="middle" class="mono" font-size="10.5" fill="#C9D1D9">LangGraph</text>
+  <rect x="238" y="92" width="70" height="22" rx="4" fill="#161B22" stroke="#21262D"/>
+  <text x="273" y="106.5" text-anchor="middle" class="mono" font-size="10.5" fill="#C9D1D9">Supabase</text>
+
+  <line x1="24" y1="126" x2="416" y2="126" stroke="#21262D"/>
+  <text x="24" y="142" class="mono" font-size="10.5" fill="#8B949E">Multi-tenant agentic SaaS</text>
+</svg>
