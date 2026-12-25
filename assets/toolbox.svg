@@ -16,7 +16,7 @@
   <rect x="24" y="150.5" width="3" height="3" fill="#30363D"/><text x="34" y="156" class="mono" font-size="11.5" fill="#C9D1D9">C</text>
   <rect x="24" y="172.5" width="3" height="3" fill="#30363D"/><text x="34" y="178" class="mono" font-size="11.5" fill="#C9D1D9">SQL</text>
 
-  <text x="249" y="32" class="mono" font-size="9.5" letter-spacing="1.1" fill="#484F58">02 / ML & AI AGENTS</text>
+  <text x="249" y="32" class="mono" font-size="9.5" letter-spacing="1.1" fill="#484F58">02 / ML &amp; AI AGENTS</text>
   <line x1="249" y1="44" x2="426" y2="44" stroke="#21262D"/>
   <rect x="249" y="62.5" width="3" height="3" fill="#10B981"/><text x="259" y="68" class="mono" font-size="11.5" fill="#C9D1D9">PyTorch</text>
   <rect x="249" y="84.5" width="3" height="3" fill="#30363D"/><text x="259" y="90" class="mono" font-size="11.5" fill="#C9D1D9">XGBoost / LightGBM</text>
@@ -25,7 +25,7 @@
   <rect x="249" y="150.5" width="3" height="3" fill="#30363D"/><text x="259" y="156" class="mono" font-size="11.5" fill="#C9D1D9">LangGraph / MCP</text>
   <rect x="249" y="172.5" width="3" height="3" fill="#30363D"/><text x="259" y="178" class="mono" font-size="11.5" fill="#C9D1D9">Transformers / Gemini</text>
 
-  <text x="474" y="32" class="mono" font-size="9.5" letter-spacing="1.1" fill="#484F58">03 / WEB & SYSTEMS</text>
+  <text x="474" y="32" class="mono" font-size="9.5" letter-spacing="1.1" fill="#484F58">03 / WEB &amp; SYSTEMS</text>
   <line x1="474" y1="44" x2="651" y2="44" stroke="#21262D"/>
   <rect x="474" y="62.5" width="3" height="3" fill="#10B981"/><text x="484" y="68" class="mono" font-size="11.5" fill="#C9D1D9">React</text>
   <rect x="474" y="84.5" width="3" height="3" fill="#30363D"/><text x="484" y="90" class="mono" font-size="11.5" fill="#C9D1D9">FastAPI</text>
@@ -34,7 +34,7 @@
   <rect x="474" y="150.5" width="3" height="3" fill="#30363D"/><text x="484" y="156" class="mono" font-size="11.5" fill="#C9D1D9">Tailwind CSS</text>
   <rect x="474" y="172.5" width="3" height="3" fill="#30363D"/><text x="484" y="178" class="mono" font-size="11.5" fill="#C9D1D9">Vite</text>
 
-  <text x="699" y="32" class="mono" font-size="9.5" letter-spacing="1.1" fill="#484F58">04 / DATA & INFRA</text>
+  <text x="699" y="32" class="mono" font-size="9.5" letter-spacing="1.1" fill="#484F58">04 / DATA &amp; INFRA</text>
   <line x1="699" y1="44" x2="876" y2="44" stroke="#21262D"/>
   <rect x="699" y="62.5" width="3" height="3" fill="#10B981"/><text x="709" y="68" class="mono" font-size="11.5" fill="#C9D1D9">PostgreSQL</text>
   <rect x="699" y="84.5" width="3" height="3" fill="#30363D"/><text x="709" y="90" class="mono" font-size="11.5" fill="#C9D1D9">Supabase</text>
